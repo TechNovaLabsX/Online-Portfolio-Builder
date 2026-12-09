@@ -1,5 +1,10 @@
 # Online Portfolio Builder
 
+## Live site and project report
+
+- [Open the live Vercel website](https://online-portfolio-builder-two.vercel.app/)
+- [Download the Word project report](./docs/Project-Documentation.docx?raw=true)
+
 Developed by Mr E HEMANATHAN
 
 Build a portfolio with a guided form, local photo upload, three layouts, HTML export, and a portable read-only share link.
