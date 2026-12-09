@@ -1,5 +1,7 @@
 # Online Portfolio Builder
 
+Developed by Mr E HEMANATHAN
+
 Build a portfolio with a guided form, local photo upload, three layouts, HTML export, and a portable read-only share link.
 
 [Open the GitHub Pages preview](https://technovalabsx.github.io/Online-Portfolio-Builder/)
