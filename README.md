@@ -3,7 +3,7 @@
 ## Live site and project report
 
 - [Open the live Vercel website](https://online-portfolio-builder-two.vercel.app/)
-- [Download the Word project report](./docs/Project-Documentation.docx?raw=true)
+- [Download the Word project report](./docs/Online%20Portfolio%20Builder.docx?raw=true)
 
 Developed by Mr E HEMANATHAN
 
